@@ -1,0 +1,11 @@
+/* NAVIGATION STUFF GOES HERE  */
+
+#cards {
+    section {
+        grid-template-areas: 
+        "photo year" 
+        "photo programs"
+        "desc desc";
+        column-gap: 1rem;
+    }
+}
