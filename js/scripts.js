@@ -12,12 +12,20 @@ const cardDiv = document.querySelector("#cards")
 allProjects.forEach( project => {
     const cardSection = document.createElement("section")
 
+    const contactInfo = document.createElement("a")
+    contactInfo.textContent = `Contact Artist: ${project.number}`
+    contactInfo.href = `tel:${project.number.replace(/-/g,"")}`
+
     const cardImg = document.createElement("img")
     cardImg.src = `images/${project.img}`
     cardImg.alt = `${project.name}`
 
     const cardYear = document.createElement("h2")
     cardYear.textContent = project.yearMade
+
+    const location = document.createElement("p")
+    location.className = "programs"
+    location.innerHTML = `${project.addLineOne}<br>${project.addLineTwo}`
 
     const usedPrograms = document.createElement("p")
     usedPrograms.className = "programs"
@@ -27,8 +35,10 @@ allProjects.forEach( project => {
     about.textContent = project.description
 
     cardSection.appendChild(cardImg)
+    cardSection.appendChild(location)
+    cardSection.appendChild(contactInfo)
     cardSection.appendChild(cardYear)
-    cardSection.appendChild(usedPrograms)
+    // cardSection.appendChild(usedPrograms)
     cardSection.appendChild(about)
     cardDiv.appendChild(cardSection)
 })

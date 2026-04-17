@@ -5,6 +5,9 @@ export const allProjects = [
         "programsUsed":["blender","photoshop"],
         "img":"Thumb1.webp",
         "name":"ray gun",
+        "number":"801-555-2026",
+        "addLineOne":"300 N Road St",
+        "addLineTwo":"Provo, UT 84604",
     },
     {
         "yearMade":"2024/2026",
@@ -12,6 +15,9 @@ export const allProjects = [
         "programsUsed":["MecaBricks","blender","photoshop","studio 2.0"],
         "img":"Thumb2.webp",
         "name":"juggernog",
+        "number":"801-555-2026",
+        "addLineOne":"300 N Road St",
+        "addLineTwo":"Provo, UT 84604",
     },
     {
         "yearMade":"2022",
@@ -19,6 +25,9 @@ export const allProjects = [
         "programsUsed":["MecaBricks","blender","photoshop","studio 2.0"],
         "img":"Thumb3.webp",
         "name":"lego skeleton",
+        "number":"801-555-2026",
+        "addLineOne":"300 N Road St",
+        "addLineTwo":"Provo, UT 84604",
     },
     {
         "yearMade":"2022",
@@ -26,6 +35,10 @@ export const allProjects = [
         "programsUsed":["MecaBricks","blender","photoshop","studio 2.0"],
         "img":"Thumb4.webp",
         "name":"lego statue of liberty",
+        "number":"801-555-2026",
+        "addLineOne":"300 N Road St",
+        "addLineTwo":"Provo, UT 84604",
+
     },
     {
         "yearMade":"2023",
@@ -33,6 +46,10 @@ export const allProjects = [
         "programsUsed":["blender","photoshop"],
         "img":"Thumb5.webp",
         "name":"the earth from space",
+        "number":"801-555-2026",
+        "addLineOne":"300 N Road St",
+        "addLineTwo":"Provo, UT 84604",
+
     },
     {
         "yearMade":"2023",
@@ -40,6 +57,9 @@ export const allProjects = [
         "programsUsed":["blender","photoshop"],
         "img":"Thumb6.webp",
         "name":"the moon from space",
+        "number":"801-555-2026",
+        "addLineOne":"300 N Road St",
+        "addLineTwo":"Provo, UT 84604",
     },
     {
         "yearMade":"2026",
@@ -47,6 +67,9 @@ export const allProjects = [
         "programsUsed":["blender","photoshop"],
         "img":"Thumb7.webp",
         "name":"gg minecraft cube",
+        "number":"801-555-2026",
+        "addLineOne":"300 N Road St",
+        "addLineTwo":"Provo, UT 84604",
     },
     {
         "yearMade":"2022",
@@ -54,5 +77,8 @@ export const allProjects = [
         "programsUsed":["blender","minecraft"],
         "img":"Thumb8.webp",
         "name":"minecraft statue of liberty",
+        "number":"801-555-2026",
+        "addLineOne":"300 N Road St",
+        "addLineTwo":"Provo, UT 84604",
     }
 ]
